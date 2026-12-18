@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Privacy Policy – Private WiFi Camera</title>
-  <meta name="description" content="Privacy Policy for Private WiFi Camera. Live video, sound, photos, motion clips and your PIN never go to our servers." />
+  <meta name="description" content="Privacy Policy for Private WiFi Camera. Live video, sound, photos, motion clips, recordings and your PIN never go to our servers." />
   <style>
     :root {
       --bg: #0b1020; --fg: #ffffff; --muted: #c7d2fe; --accent: #0ea5e9;
@@ -31,20 +31,22 @@
       <strong>App:</strong> Private WiFi Camera<br/>
       <strong>Developer:</strong> Mudit Singh Sengar<br/>
       <strong>Contact:</strong> <a href="mailto:developer.matrology@gmail.com">developer.matrology@gmail.com</a><br/>
-      <strong>Effective date:</strong> 2026-12-13
+      <strong>Effective date:</strong> 2026-12-18
     </div>
 
     <h2>In short</h2>
     <div class="card">
-      <p>Private WiFi Camera turns one Android device into a camera and lets your other devices watch it on the same Wi-Fi. <strong>Live video, sound, photos, motion clips and your PIN never go to our servers.</strong> The app has no accounts and no login. To keep the app working, to send the alerts you ask for, and for Premium, the app sends some data to our own servers (hosted by Cloudflare) and to Google services. This page says what, why and for how long. We do not sell personal data.</p>
+      <p>Private WiFi Camera turns one Android device into a camera and lets your other devices watch it on the same Wi-Fi. <strong>Live video, sound, photos, motion clips, recordings and your PIN never go to our servers.</strong> The app has no accounts and no login. To keep the app working, to send the alerts you ask for, and for Premium, the app sends some data to our own servers (hosted by Cloudflare) and to Google services. This page says what, why and for how long. We do not sell personal data.</p>
     </div>
 
     <h2>What stays on your devices</h2>
     <ul>
       <li><strong>Live video and sound</strong> go directly from the camera to the devices watching it, inside your Wi-Fi. They are not sent over the internet.</li>
       <li><strong>Motion clips</strong> are saved on the camera device. Devices that watch fetch them over the same Wi-Fi.</li>
+      <li><strong>Recordings</strong> (Record all the time) are saved on the camera device, in Documents › LocalCast Timeline, hidden from the gallery, until the space you chose is full; the oldest are deleted first. They stay on the device when the app is removed, until you delete them. Devices that watch fetch them over the same Wi-Fi, with the camera’s PIN if it has one. The date and time can be written into the video.</li>
       <li><strong>Recordings and snapshots</strong> you make while watching are saved only on your device.</li>
       <li><strong>Talking through a camera:</strong> your voice goes encrypted over your Wi-Fi straight to the camera device, which plays it out loud. It is not recorded, stored or sent over the internet.</li>
+      <li><strong>Who is watching:</strong> a device that watches tells the camera its name (the name given to it in its settings, else its maker and model), so the camera can show who is watching. It goes only over your Wi-Fi.</li>
       <li><strong>Your PIN</strong> is checked on your devices. Only a proof made from it, which cannot be turned back into the PIN, ever leaves a device (see “Remote start”).</li>
       <li><strong>Logs</strong> for finding problems are kept on the device, in the app’s private storage. They leave it only if you choose to share them: “Contact support” (Premium screen) and “Email us” (Questions and answers) add them as a locked file to an email that you write and send to us from your own email app. Only we can open that file; it holds what the app did, never pictures, video or sound.</li>
     </ul>
@@ -58,8 +60,8 @@
     <p>If the app crashes, stops responding or has an error, it may send a report to Google’s Firebase Crashlytics: the error and where it happened, recent steps in the app, the open screen and the camera’s state, the app version, the kind of device and its details (such as model, system version, memory and storage), and random IDs. Reports about crashes in native code also include part of the app’s memory, which Google deletes after processing. For errors the app handles itself, we remove device and camera names, network and email addresses, links, file paths, Wi-Fi names and long IDs from the message first; this is not possible for crashes. Google keeps crash reports for 90 days.</p>
 
     <h2>Alerts over the internet</h2>
-    <p>Internet alerts are on for every camera until you turn them off in its settings. Each alert about motion (if motion detection is on), heat or a low battery sends the camera’s name, the time, the kind of alert, a random alert ID and a random code that identifies the camera, through our server (hosted by Cloudflare) and Google’s Firebase Cloud Messaging, to the devices that turned on alerts for that camera. Motion alerts also send how much of the picture changed; battery alerts the battery level; heat alerts the old and new resolution, whether the device is still hot, and the battery temperature. Our server does not store alerts. Google keeps an alert until it is delivered, at most one hour. No video, pictures or PINs are sent.</p>
-    <p><strong>Camera watch.</strong> While internet alerts are on, a running camera tells our server every 10 minutes that it is still running (or turned off), using its random code. If a camera stops reporting, or tells the server why it stopped, the devices with its alerts are told that it went off and when it is on again. When you stop the camera yourself, it says so, and whether devices with its PIN may still start it. Devices that watched it with the PIN can ask our server for this status (“Your cameras”). Our server stores only the camera’s code (a one-way hash, no name), the times of the reports, this status, the camera’s current video quality, front or back camera and lens, the qualities and lenses it offers, and whether it is waiting for Wi-Fi, has no camera access or has notifications turned off. It deletes them 30 days after the last report.</p>
+    <p>Internet alerts are on for every camera until you turn them off in its settings. Each alert about motion (if motion detection is on), heat or a low battery sends the camera’s name, the time, the kind of alert, a random alert ID and a random code that identifies the camera, through our server (hosted by Cloudflare) and Google’s Firebase Cloud Messaging, to the devices that turned on alerts for that camera. Motion alerts also send how much of the picture changed; battery alerts the battery level; heat alerts the old and new resolution, whether the device is still hot, and the battery temperature. If the camera has no internet when it sees motion, it keeps the times on the device and, once the internet is back, sends one alert with the camera’s name, how many times it saw motion, and the first and last time. Our server does not store alerts. Google keeps an alert until it is delivered, at most one hour. No video, pictures or PINs are sent.</p>
+    <p><strong>Camera watch.</strong> While internet alerts are on, a running camera tells our server every 10 minutes that it is still running (or turned off), using its random code. If a camera stops reporting, or tells the server why it stopped, the devices with its alerts are told that it went off and when it is on again. When you stop the camera yourself, it says so, and whether devices with its PIN may still start it; while they may, it repeats this every 15 minutes with its battery level, and sooner when such a device shows it and its battery reading is older. Devices that watched it with the PIN can ask our server for this status (“Your cameras”). Our server stores only the camera’s code (a one-way hash, no name), the times of the reports, this status, the camera’s current video quality, front or back camera and lens, the qualities and lenses it offers, whether it is waiting for Wi-Fi, has no camera access or has notifications turned off, and its battery level and whether it is charging. It deletes them 30 days after the last report.</p>
     <p><strong>Remote start and turn off.</strong> A device that knows the camera’s PIN can ask a camera whose app was closed to start again, ask a running camera to turn off, or change its video quality, front or back camera and lens. The request carries the camera’s code, a proof made from the PIN (not the PIN), the time, a random number used once, the setting asked for, and the asking device’s name, so the camera can show who asked. It passes through our server and Google’s Firebase Cloud Messaging (kept at most 5 minutes until delivered) and is not stored by us.</p>
 
     <h2>News and offers</h2>
